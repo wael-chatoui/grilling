@@ -18,7 +18,7 @@ The recommended option is labelled "(Recommandé)", in French. Change that word 
 ## Install
 
 ```sh
-git clone git@github.com:wael-chatoui/grilling.git ~/.claude/skills/grilling
+git clone https://github.com/wael-chatoui/grilling.git ~/.claude/skills/grilling
 ```
 
 Then type `/grilling` in Claude Code, followed by the plan to examine.
